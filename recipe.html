@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheesy Baked Ziti · Paprika</title>
+<meta name="description" content="Paprika is a food blog theme for WordPress. Easy recipes, big photos, and a clean modern look.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-recipe">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar (optional, switch on or off) -->
+<div class="announce">
+  <p>New here? Start with the <a href="recipes.html">10 family dinners under $2 a plate</a></p>
+</div>
+
+<!-- Top navigation -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="icon-btn nav__burger" id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <button class="icon-btn" id="searchOpen" aria-label="Search recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+
+    <a class="nav__mini-logo" href="/" aria-label="Paprika home">Paprika</a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <button class="icon-btn menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-sub">
+          <a href="recipes.html" aria-current="page">Recipes <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a>
+          <ul class="sub">
+            <li><a href="recipes.html?cat=breakfast">Pasta Night</a></li>
+            <li><a href="recipes.html?cat=mains">One-Pot</a></li>
+            <li><a href="recipes.html?cat=baking">Sheet Pan</a></li>
+            <li><a href="recipes.html">Recipe index</a></li>
+          </ul>
+        </li>
+        <li><a href="recipes.html?cat=lunch">Soups</a></li>
+        <li><a href="recipes.html?cat=desserts">Freezer Meals</a></li>
+        <li><a href="recipes.html?cat=drinks">Sides</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li class="menu__only-mobile"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <a class="icon-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 20.5 12.2 11M9.3 13.2c-1-2.7.6-5.2 3.2-5.2 2.3 0 3.7 1.8 3.2 4-.5 2.2-2.3 3.3-3.9 2.3"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+      <a class="icon-btn nav__mail" href="#newsletter" aria-label="Newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div class="search" id="search" hidden>
+  <form class="search__box" role="search" action="recipes.html" method="get">
+    <label class="eyebrow" for="searchInput">What are you hungry for?</label>
+    <div class="search__row">
+      <input id="searchInput" name="q" type="search" placeholder="pancakes, pasta, something sweet" autocomplete="off">
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <ul class="search__tags">
+      <li><a href="recipes.html?time=30">30 minute dinners</a></li>
+      <li><a href="recipes.html?cat=breakfast">breakfast</a></li>
+      <li><a href="recipes.html?cat=baking">baking</a></li>
+      <li><a href="recipes.html?cat=drinks">drinks</a></li>
+      <li><a href="recipes.html?cat=desserts">something sweet</a></li>
+    </ul>
+  </form>
+</div>
+
+<!-- Logo band -->
+<div class="brand brand--small">
+<div class="brand__inner">
+  <span class="price-dot" aria-hidden="true"><span>Under $2<small>a plate</small></span></span>
+  <a class="brand__logo" href="/">Paprika</a>
+  <p class="brand__tag">good dinners, small grocery bills</p>
+</div>
+</div>
+
+<main id="main">
+
+  <article class="post">
+    <header class="post-head container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><a href="recipes.html">Recipes</a><span aria-hidden="true">/</span><a href="recipes.html">Pasta Night</a>
+      </nav>
+      <h1>Cheesy Baked <em>Ziti</em></h1>
+      <p class="lede">One pot of sauce, one box of pasta and a bubbling cheesy top. Feeds a crowd for less than a takeaway pizza.</p>
+
+      <ul class="facts">
+        <li><span>Prep</span><b>15 min</b></li>
+        <li><span>Cook</span><b>30 min</b></li>
+        <li><span>Serves</span><b>6</b></li>
+        <li><span>Rating</span><b><i class="stars" aria-hidden="true">★★★★★</i> 4.9 <a class="muted" href="#comments">(128)</a></b></li>
+      </ul>
+
+      <div class="post-actions">
+        <a class="btn" href="#recipe">Jump to recipe</a>
+        <button class="btn btn--ghost" type="button" data-print>Print</button>
+        <button class="btn btn--ghost" type="button" data-save aria-pressed="false">Save</button>
+      </div>
+
+      <p class="byline"><img src="https://images.unsplash.com/photo-1625631980683-825234bfb7d5?auto=format&fit=crop&w=96&h=96&q=75" alt="" width="96" height="96"> by <a href="about.html">Mia</a> <span aria-hidden="true">·</span> updated 12 November 2026</p>
+    </header>
+
+    <figure class="post-hero container">
+      <img src="https://images.unsplash.com/photo-1602541770236-d2b65f51202c?auto=format&fit=crop&w=1600&h=960&q=75" alt="Cheesy baked ziti in a dish" width="1600" height="960">
+    </figure>
+
+    <div class="prose">
+      <p class="dropcap">Baked ziti is the dinner I make when the week has been long and the bank account is looking short. One pot of sauce, one box of pasta and a bag of cheese feed six people, with a little left for lunch.</p>
+      <p>The trick is cooking the pasta for two minutes less than the packet says. It finishes in the oven, soaks up the sauce and never goes mushy. A spoon of ricotta through the middle makes it taste like a restaurant dish, for about 50 cents more.</p>
+
+      <h2>Why it is on repeat</h2>
+      <ul>
+        <li><b>Under $9 for the whole dish.</b> That is $1.45 a plate for six people.</li>
+        <li><b>Cupboard ingredients.</b> Pasta, a tin of tomatoes, an onion, garlic and cheese.</li>
+        <li><b>It freezes beautifully.</b> Bake two, eat one and freeze one for a busy night.</li>
+      </ul>
+
+      <div class="duo">
+        <figure><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&h=1100&q=75" alt="Writing a weekly dinner plan" width="900" height="1100" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1602541770236-d2b65f51202c?auto=format&fit=crop&w=900&h=1100&q=75" alt="Cheesy baked ziti in a dish" width="900" height="1100" loading="lazy"></figure>
+      </div>
+
+      <h2>A few notes on ingredients</h2>
+      <p><b>Pasta.</b> Ziti, penne or rigatoni all work. Buy whichever is on offer.</p>
+      <p><b>Cheese.</b> A block of mozzarella costs less than a bag of grated, and melts better. Grate it while the sauce simmers.</p>
+      <p><b>Ricotta.</b> Optional. Cottage cheese works too and costs less.</p>
+
+      <aside class="tip">
+        <p class="kicker">Mia&#x27;s tip</p>
+        <p>Cook a double batch of sauce. Half goes in the ziti tonight, half goes in the freezer for next week. That is one less dinner to think about.</p>
+      </aside>
+
+      <h2>How to freeze it</h2>
+      <p>Build the dish in a foil tray, cover it well and freeze it before baking. Bake from frozen at 180°C (350°F) for about an hour, covered for the first 40 minutes.</p>
+    </div>
+
+    <!-- Recipe card. In WordPress this is the WP Recipe Maker card, styled to match. -->
+    <section class="rc" id="recipe" aria-labelledby="rcTitle">
+      <header class="rc__head">
+        <img src="https://images.unsplash.com/photo-1602541770236-d2b65f51202c?auto=format&fit=crop&w=400&h=400&q=75" alt="" width="400" height="400" loading="lazy">
+        <div>
+          <p class="eyebrow">Pasta Night</p>
+          <h2 id="rcTitle">Cheesy Baked Ziti</h2>
+          <p>A big dish of pasta baked in tomato sauce with a bubbling cheesy top. Feeds six for under $9.</p>
+          <p class="rc__rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 128 ratings</p>
+        </div>
+      </header>
+
+      <ul class="rc__times">
+        <li><span>Prep</span><b>15 min</b></li>
+        <li><span>Cook</span><b>30 min</b></li>
+        <li><span>Total</span><b>45 min</b></li>
+        <li><span>Makes</span><b><span data-yield data-base="6">6</span> plates</b></li>
+      </ul>
+
+      <div class="rc__tools">
+        <div class="rc__scale" role="group" aria-label="Scale the recipe">
+          <span class="eyebrow">Scale</span>
+          <button type="button" data-scale="0.5">½x</button>
+          <button type="button" data-scale="1" class="is-active">1x</button>
+          <button type="button" data-scale="2">2x</button>
+          <button type="button" data-scale="3">3x</button>
+        </div>
+        <button class="link" type="button" data-print>Print recipe</button>
+      </div>
+
+      <div class="rc__cols">
+        <div class="rc__ing">
+          <h3>Ingredients</h3>
+          <ul>
+            <li><label><input type="checkbox"><span><b data-qty="450">450</b> g ziti or penne</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="1">1</b> tbsp olive oil</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="1">1</b> onion, chopped</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="3">3</b> cloves garlic, chopped</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="2">2</b> tins chopped tomatoes, 400 g each</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="1">1</b> tsp dried oregano</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="250">250</b> g ricotta or cottage cheese</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="200">200</b> g mozzarella, grated</span></label></li>
+            <li><label><input type="checkbox"><span>salt and pepper, to taste</span></label></li>
+          </ul>
+        </div>
+
+        <div class="rc__steps">
+          <h3>Method</h3>
+          <ol>
+            <li><p><b>Get ready.</b> Heat the oven to 200°C (400°F). Put a big pot of salted water on to boil.</p></li>
+            <li><p><b>Make the sauce.</b> Soften the onion in the oil for 5 minutes, add the garlic for 1 minute, then the tomatoes and oregano. Simmer for 10 minutes and season.</p></li>
+            <li><p><b>Cook the pasta.</b> Boil it for 2 minutes less than the packet says, then drain.</p></li>
+            <li><p><b>Mix.</b> Stir the pasta into the sauce, then spoon half into a baking dish. Dot with the ricotta and cover with the rest.</p></li>
+            <li><p><b>Bake.</b> Scatter the mozzarella over the top and bake for 20 minutes, until golden and bubbling.</p></li>
+            <li><p><b>Serve.</b> Rest for 5 minutes so it cuts into neat squares.</p></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="rc__notes">
+        <h3>Notes</h3>
+        <p><b>To freeze:</b> build it in a foil tray, cover and freeze before baking for up to three months. Bake from frozen for about an hour.</p><p><b>Cheaper still:</b> swap the ricotta for cottage cheese, or leave it out.</p>
+      </div>
+
+      <dl class="rc__nutri">
+        <div><dt>Calories</dt><dd>520</dd></div>
+        <div><dt>Carbs</dt><dd>68 g</dd></div>
+        <div><dt>Protein</dt><dd>24 g</dd></div>
+        <div><dt>Fat</dt><dd>16 g</dd></div>
+      </dl>
+      <p class="rc__small">Nutrition is an estimate for one serving.</p>
+
+      <footer class="rc__foot">
+        <p><span class="kicker">Made it?</span> Tag <a href="#">@paprikakitchen</a> so I can see how it turned out.</p>
+        <a class="btn" href="#comments">Leave a rating</a>
+      </footer>
+    </section>
+
+    <div class="prose prose--after">
+      <ul class="tags" aria-label="Tags">
+        <li><a href="recipes.html">pasta night</a></li>
+        <li><a href="recipes.html">budget</a></li>
+        <li><a href="recipes.html">freezer friendly</a></li>
+      </ul>
+
+      <section class="author">
+        <img src="https://images.unsplash.com/photo-1625631980683-825234bfb7d5?auto=format&fit=crop&w=240&h=240&q=75" alt="" width="240" height="240" loading="lazy">
+        <div>
+          <p class="eyebrow">Written by</p>
+          <h2>Mia</h2>
+          <p>I cook real dinners in a small kitchen and write down what works. Every recipe here is tested at least three times before it goes up.</p>
+          <a class="link" href="about.html">More about me <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <!-- Related -->
+  <section class="container related" aria-labelledby="relTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Keep cooking</p>
+        <h2 class="title" id="relTitle">You might also <em>like</em></h2>
+      </div>
+      <a class="link" href="recipes.html">All recipes <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="grid">
+      <article class="card" data-cat="breakfast" data-time="20">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1632808664408-f8ab196b0523?auto=format&fit=crop&w=800&h=1000&q=75" alt="Spaghetti and meatballs" width="800" height="1000" loading="lazy"><span class="card__time">20 min</span><span class="price-tag"><b>$2.10</b><small>a plate</small></span></a>
+  <p class="card__cat">Pasta Night</p>
+  <h3><a href="recipe.html">Spaghetti and Turkey Meatballs</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(141)</span></p>
+</article>
+<article class="card" data-cat="breakfast" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1667499989723-c4ab9549d63c?auto=format&fit=crop&w=800&h=1000&q=75" alt="A pot of stovetop mac and cheese" width="800" height="1000" loading="lazy"><span class="card__time">15 min</span><span class="price-tag"><b>$0.85</b><small>a plate</small></span></a>
+  <p class="card__cat">Pasta Night</p>
+  <h3><a href="recipe.html">Stovetop Mac and Cheese</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(83)</span></p>
+</article>
+<article class="card" data-cat="baking" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1614398751058-eb2e0bf63e53?auto=format&fit=crop&w=800&h=1000&q=75" alt="Sticky chicken thighs on a sheet pan" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="price-tag"><b>$2.25</b><small>a plate</small></span></a>
+  <p class="card__cat">Sheet Pan</p>
+  <h3><a href="recipe.html">Sticky Sheet Pan Chicken Thighs</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 5.0 out of 5">★★★★★</span> 5.0 <span class="muted">(302)</span></p>
+</article>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section class="comments" id="comments" aria-labelledby="comTitle">
+    <div class="comments__inner">
+      <h2 class="title" id="comTitle">128 comments and <em>ratings</em></h2>
+
+      <ol class="comments__list">
+        <li class="comment">
+          <div class="comment__who"><span class="avatar" aria-hidden="true">R</span><div><b>Rachel</b><small>3 days ago</small></div><span class="stars" aria-label="Rated 5 out of 5">★★★★★</span></div>
+          <p>Made this on Sunday with penne because it was on offer. It fed all five of us and there was enough left for two lunches. Cooking the pasta two minutes less really is the trick.</p>
+          <ol class="comment__replies">
+            <li class="comment">
+              <div class="comment__who"><span class="avatar avatar--author" aria-hidden="true">M</span><div><b>Mia</b><small>author · 2 days ago</small></div></div>
+              <p>Two lunches out of one dish is the best news, Rachel. That is exactly how it is meant to go.</p>
+            </li>
+          </ol>
+        </li>
+        <li class="comment">
+          <div class="comment__who"><span class="avatar" aria-hidden="true">J</span><div><b>Jonas</b><small>1 week ago</small></div><span class="stars" aria-label="Rated 5 out of 5">★★★★★</span></div>
+          <p>Built one in a foil tray and froze it before baking, like the notes say. Baked it from frozen on a Wednesday and it tasted like I had cooked that night.</p>
+        </li>
+      </ol>
+
+      <form class="form comment-form" action="#" data-thanks="Thank you. Your comment is waiting to be approved.">
+        <h3>Leave a comment</h3>
+        <fieldset class="rate">
+          <legend class="eyebrow">Your rating</legend>
+          <div class="rate__stars">
+            <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars">★</label>
+            <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label>
+            <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label>
+            <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label>
+            <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label>
+          </div>
+        </fieldset>
+        <div class="form__row">
+          <p><label for="cName">Name</label><input id="cName" type="text" required></p>
+          <p><label for="cEmail">Email</label><input id="cEmail" type="email" required></p>
+        </div>
+        <p><label for="cText">Comment</label><textarea id="cText" rows="5" required></textarea></p>
+        <button class="btn" type="submit">Post comment</button>
+      </form>
+    </div>
+  </section>
+
+    <!-- Newsletter -->
+  <section class="news news--ink" id="newsletter" aria-labelledby="newsTitle">
+    <div class="container news__inner">
+      <p class="kicker">Your Sunday dinner plan</p>
+      <h2 class="title" id="newsTitle">Five dinners a week. <em>One shopping list.</em></h2>
+      <p>Join 12,000 busy families. Every Sunday you get five dinners for the week, the shopping list and what it all costs.</p>
+      <form class="news__form" action="#" data-thanks="You're in. Your first plan comes on Sunday.">
+        <label class="sr-only" for="email">Your email</label>
+        <input id="email" type="email" placeholder="your email" required>
+        <button class="btn" type="submit">Send me the plan</button>
+      </form>
+      <small>No spam. Unsubscribe any time.</small>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <div class="foot__brand">
+      <a class="foot__logo" href="/">Paprika</a>
+      <p>Good dinners, small grocery bills. Every recipe is priced out at a normal supermarket and tested on a hungry family.</p>
+    </div>
+    <nav aria-label="Recipes">
+      <h2 class="eyebrow">Recipes</h2>
+      <ul><li><a href="recipes.html?cat=mains">One-Pot</a></li><li><a href="recipes.html?cat=lunch">Soups</a></li><li><a href="recipes.html?cat=desserts">Freezer Meals</a></li><li><a href="recipes.html?cat=drinks">Sides</a></li></ul>
+    </nav>
+    <nav aria-label="About">
+      <h2 class="eyebrow">About</h2>
+      <ul><li><a href="about.html">My story</a></li><li><a href="contact.html">Work with me</a></li><li><a href="contact.html">Contact</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="eyebrow">Follow</h2>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li><li><a href="#">YouTube</a></li><li><a href="#newsletter">Newsletter</a></li></ul>
+    </nav>
+  </div>
+  <div class="container foot__base">
+    <p>© 2026 Paprika. All rights reserved.</p>
+    <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

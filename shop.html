@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop · Paprika</title>
+<meta name="description" content="Paprika is a food blog theme for WordPress. Easy recipes, big photos, and a clean modern look.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-shop">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar (optional, switch on or off) -->
+<div class="announce">
+  <p>New here? Start with the <a href="recipes.html">10 family dinners under $2 a plate</a></p>
+</div>
+
+<!-- Top navigation -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="icon-btn nav__burger" id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <button class="icon-btn" id="searchOpen" aria-label="Search recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+
+    <a class="nav__mini-logo" href="/" aria-label="Paprika home">Paprika</a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <button class="icon-btn menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-sub">
+          <a href="recipes.html">Recipes <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a>
+          <ul class="sub">
+            <li><a href="recipes.html?cat=breakfast">Pasta Night</a></li>
+            <li><a href="recipes.html?cat=mains">One-Pot</a></li>
+            <li><a href="recipes.html?cat=baking">Sheet Pan</a></li>
+            <li><a href="recipes.html">Recipe index</a></li>
+          </ul>
+        </li>
+        <li><a href="recipes.html?cat=lunch">Soups</a></li>
+        <li><a href="recipes.html?cat=desserts">Freezer Meals</a></li>
+        <li><a href="recipes.html?cat=drinks">Sides</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li class="menu__only-mobile"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <a class="icon-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 20.5 12.2 11M9.3 13.2c-1-2.7.6-5.2 3.2-5.2 2.3 0 3.7 1.8 3.2 4-.5 2.2-2.3 3.3-3.9 2.3"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+      <a class="icon-btn nav__mail" href="#newsletter" aria-label="Newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div class="search" id="search" hidden>
+  <form class="search__box" role="search" action="recipes.html" method="get">
+    <label class="eyebrow" for="searchInput">What are you hungry for?</label>
+    <div class="search__row">
+      <input id="searchInput" name="q" type="search" placeholder="pancakes, pasta, something sweet" autocomplete="off">
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <ul class="search__tags">
+      <li><a href="recipes.html?time=30">30 minute dinners</a></li>
+      <li><a href="recipes.html?cat=breakfast">breakfast</a></li>
+      <li><a href="recipes.html?cat=baking">baking</a></li>
+      <li><a href="recipes.html?cat=drinks">drinks</a></li>
+      <li><a href="recipes.html?cat=desserts">something sweet</a></li>
+    </ul>
+  </form>
+</div>
+
+<!-- Logo band -->
+<div class="brand brand--small">
+<div class="brand__inner">
+  <span class="price-dot" aria-hidden="true"><span>Under $2<small>a plate</small></span></span>
+  <a class="brand__logo" href="/">Paprika</a>
+  <p class="brand__tag">good dinners, small grocery bills</p>
+</div>
+</div>
+
+<main id="main">
+
+  <header class="page-head container">
+    <p class="eyebrow">The shop</p>
+    <h1>Meal plans that <em>save money</em></h1>
+    <p class="lede">Everything is a digital download. Pay once, open it on any screen, and print it at home if you like paper.</p>
+  </header>
+
+  <section class="band band--tight">
+    <div class="split split--feature container">
+      <div class="split__img">
+        <span class="badge">Bestseller</span>
+        <img src="https://images.unsplash.com/photo-1546453570-d2fcacdafbb2?auto=format&fit=crop&w=1100&h=1000&q=75" alt="A cheesy pasta bake" width="1100" height="1000">
+      </div>
+      <div class="split__text">
+        <p class="eyebrow">Ebook · 42 recipes</p>
+        <h2 class="title">30 Minute <em>Dinners</em></h2>
+        <p>Six weeks of weeknight dinners with a shopping list for every week. Nothing takes longer than half an hour, and most of it is one pan.</p>
+        <ul class="ticks">
+          <li>42 tested recipes with a photo for each</li>
+          <li>6 weekly shopping lists you can print</li>
+          <li>Swaps for vegetarian and gluten free</li>
+        </ul>
+        <p class="price"><b>$12</b> <s>$18</s></p>
+        <button class="btn" type="button" data-cart>Add to cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="container store" aria-label="Products">
+    <div class="index__tools">
+      <div class="filters" role="group" aria-label="Filter products" id="shopCats">
+        <button class="is-active" data-cat="all">All</button>
+        <button data-cat="ebook">Ebooks</button>
+        <button data-cat="printable">Printables</button>
+        <button data-cat="bundle">Bundles</button>
+      </div>
+      <p class="index__count" id="cartCount" aria-live="polite">Your cart is empty</p>
+    </div>
+
+    <div class="grid" id="shopGrid">
+      <article class="pcard" data-cat="ebook">
+        <a class="pcard__img" href="#"><span class="badge">Sale</span><img src="https://images.unsplash.com/photo-1546453570-d2fcacdafbb2?auto=format&fit=crop&w=800&h=800&q=75" alt="A cheesy pasta bake" width="800" height="800" loading="lazy"></a>
+        <p class="card__cat">Ebook</p>
+        <h3><a href="#">30 Minute Dinners</a></h3>
+        <p class="pcard__row"><span class="muted">42 recipes</span><span class="price"><b>$12</b> <s>$18</s></span></p>
+        <button class="btn btn--ghost" type="button" data-cart>Add to cart</button>
+      </article>
+      <article class="pcard" data-cat="ebook">
+        <a class="pcard__img" href="#"><img src="https://images.unsplash.com/photo-1668665771757-4d42737d295a?auto=format&fit=crop&w=800&h=800&q=75" alt="A burrito bowl with beans and corn" width="800" height="800" loading="lazy"></a>
+        <p class="card__cat">Ebook</p>
+        <h3><a href="#">The Brunch Edit</a></h3>
+        <p class="pcard__row"><span class="muted">25 recipes</span><span class="price"><b>$9</b></span></p>
+        <button class="btn btn--ghost" type="button" data-cart>Add to cart</button>
+      </article>
+      <article class="pcard" data-cat="printable">
+        <a class="pcard__img" href="#"><img src="https://images.unsplash.com/photo-1667499745120-f9bcef8f584e?auto=format&fit=crop&w=800&h=800&q=75" alt="Meal prep boxes for the week" width="800" height="800" loading="lazy"></a>
+        <p class="card__cat">Printable</p>
+        <h3><a href="#">Meal Prep Planner</a></h3>
+        <p class="pcard__row"><span class="muted">4 weeks</span><span class="price"><b>$6</b></span></p>
+        <button class="btn btn--ghost" type="button" data-cart>Add to cart</button>
+      </article>
+      <article class="pcard" data-cat="ebook">
+        <a class="pcard__img" href="#"><img src="https://images.unsplash.com/photo-1674135529596-cb1f707d231d?auto=format&fit=crop&w=800&h=800&q=75" alt="Chicken enchiladas in a baking dish" width="800" height="800" loading="lazy"></a>
+        <p class="card__cat">Ebook</p>
+        <h3><a href="#">Weekend Baking</a></h3>
+        <p class="pcard__row"><span class="muted">30 recipes</span><span class="price"><b>$10</b></span></p>
+        <button class="btn btn--ghost" type="button" data-cart>Add to cart</button>
+      </article>
+      <article class="pcard" data-cat="printable">
+        <a class="pcard__img" href="#"><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&h=800&q=75" alt="Writing a weekly dinner plan" width="800" height="800" loading="lazy"></a>
+        <p class="card__cat">Printable</p>
+        <h3><a href="#">Pantry Staples Checklist</a></h3>
+        <p class="pcard__row"><span class="muted">2 pages</span><span class="price"><b>$3</b></span></p>
+        <button class="btn btn--ghost" type="button" data-cart>Add to cart</button>
+      </article>
+      <article class="pcard" data-cat="bundle">
+        <a class="pcard__img" href="#"><span class="badge">Save $8</span><img src="https://images.unsplash.com/photo-1729450411240-6b4fccdfe10d?auto=format&fit=crop&w=800&h=800&q=75" alt="A family table full of dishes" width="800" height="800" loading="lazy"></a>
+        <p class="card__cat">Bundle</p>
+        <h3><a href="#">The Whole Kitchen Bundle</a></h3>
+        <p class="pcard__row"><span class="muted">3 ebooks + planner</span><span class="price"><b>$29</b> <s>$37</s></span></p>
+        <button class="btn btn--ghost" type="button" data-cart>Add to cart</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="container">
+    <ul class="perks">
+      <li><h3>Instant download</h3><p>Your link arrives by email the moment you pay.</p></li>
+      <li><h3>Print at home</h3><p>Every page is laid out for A4 and US Letter.</p></li>
+      <li><h3>Yours to keep</h3><p>Download again any time, on any device.</p></li>
+    </ul>
+  </section>
+
+    <!-- Newsletter -->
+  <section class="news news--ink" id="newsletter" aria-labelledby="newsTitle">
+    <div class="container news__inner">
+      <p class="kicker">Your Sunday dinner plan</p>
+      <h2 class="title" id="newsTitle">Five dinners a week. <em>One shopping list.</em></h2>
+      <p>Join 12,000 busy families. Every Sunday you get five dinners for the week, the shopping list and what it all costs.</p>
+      <form class="news__form" action="#" data-thanks="You're in. Your first plan comes on Sunday.">
+        <label class="sr-only" for="email">Your email</label>
+        <input id="email" type="email" placeholder="your email" required>
+        <button class="btn" type="submit">Send me the plan</button>
+      </form>
+      <small>No spam. Unsubscribe any time.</small>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <div class="foot__brand">
+      <a class="foot__logo" href="/">Paprika</a>
+      <p>Good dinners, small grocery bills. Every recipe is priced out at a normal supermarket and tested on a hungry family.</p>
+    </div>
+    <nav aria-label="Recipes">
+      <h2 class="eyebrow">Recipes</h2>
+      <ul><li><a href="recipes.html?cat=mains">One-Pot</a></li><li><a href="recipes.html?cat=lunch">Soups</a></li><li><a href="recipes.html?cat=desserts">Freezer Meals</a></li><li><a href="recipes.html?cat=drinks">Sides</a></li></ul>
+    </nav>
+    <nav aria-label="About">
+      <h2 class="eyebrow">About</h2>
+      <ul><li><a href="about.html">My story</a></li><li><a href="contact.html">Work with me</a></li><li><a href="contact.html">Contact</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="eyebrow">Follow</h2>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li><li><a href="#">YouTube</a></li><li><a href="#newsletter">Newsletter</a></li></ul>
+    </nav>
+  </div>
+  <div class="container foot__base">
+    <p>© 2026 Paprika. All rights reserved.</p>
+    <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

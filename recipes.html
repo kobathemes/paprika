@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe index · Paprika</title>
+<meta name="description" content="Paprika is a food blog theme for WordPress. Easy recipes, big photos, and a clean modern look.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-recipes">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar (optional, switch on or off) -->
+<div class="announce">
+  <p>New here? Start with the <a href="recipes.html">10 family dinners under $2 a plate</a></p>
+</div>
+
+<!-- Top navigation -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="icon-btn nav__burger" id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <button class="icon-btn" id="searchOpen" aria-label="Search recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+
+    <a class="nav__mini-logo" href="/" aria-label="Paprika home">Paprika</a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <button class="icon-btn menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-sub">
+          <a href="recipes.html" aria-current="page">Recipes <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a>
+          <ul class="sub">
+            <li><a href="recipes.html?cat=breakfast">Pasta Night</a></li>
+            <li><a href="recipes.html?cat=mains">One-Pot</a></li>
+            <li><a href="recipes.html?cat=baking">Sheet Pan</a></li>
+            <li><a href="recipes.html">Recipe index</a></li>
+          </ul>
+        </li>
+        <li><a href="recipes.html?cat=lunch">Soups</a></li>
+        <li><a href="recipes.html?cat=desserts">Freezer Meals</a></li>
+        <li><a href="recipes.html?cat=drinks">Sides</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li class="menu__only-mobile"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <a class="icon-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 20.5 12.2 11M9.3 13.2c-1-2.7.6-5.2 3.2-5.2 2.3 0 3.7 1.8 3.2 4-.5 2.2-2.3 3.3-3.9 2.3"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+      <a class="icon-btn nav__mail" href="#newsletter" aria-label="Newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div class="search" id="search" hidden>
+  <form class="search__box" role="search" action="recipes.html" method="get">
+    <label class="eyebrow" for="searchInput">What are you hungry for?</label>
+    <div class="search__row">
+      <input id="searchInput" name="q" type="search" placeholder="pancakes, pasta, something sweet" autocomplete="off">
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <ul class="search__tags">
+      <li><a href="recipes.html?time=30">30 minute dinners</a></li>
+      <li><a href="recipes.html?cat=breakfast">breakfast</a></li>
+      <li><a href="recipes.html?cat=baking">baking</a></li>
+      <li><a href="recipes.html?cat=drinks">drinks</a></li>
+      <li><a href="recipes.html?cat=desserts">something sweet</a></li>
+    </ul>
+  </form>
+</div>
+
+<!-- Logo band -->
+<div class="brand brand--small">
+<div class="brand__inner">
+  <span class="price-dot" aria-hidden="true"><span>Under $2<small>a plate</small></span></span>
+  <a class="brand__logo" href="/">Paprika</a>
+  <p class="brand__tag">good dinners, small grocery bills</p>
+</div>
+</div>
+
+<main id="main">
+
+  <header class="page-head container">
+    <p class="eyebrow">Recipe index</p>
+    <h1>All the <em>recipes</em></h1>
+    <p class="lede">Filter by meal, by how much time you have, or search for what is in your fridge.</p>
+  </header>
+
+  <section class="container index" aria-label="Recipes">
+    <div class="index__tools">
+      <div class="filters" role="group" aria-label="Filter by meal" id="indexCats">
+        <button class="is-active" data-cat="all">All</button>
+        <button data-cat="breakfast">Pasta Night</button>
+        <button data-cat="mains">One-Pot</button>
+        <button data-cat="lunch">Soups</button>
+        <button data-cat="desserts">Freezer Meals</button>
+        <button data-cat="drinks">Sides</button>
+        <button data-cat="baking">Sheet Pan</button>
+      </div>
+      <div class="index__fields">
+        <label class="field field--search">
+          <span class="sr-only">Search recipes</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <input id="indexSearch" type="search" placeholder="search recipes">
+        </label>
+        <label class="field">
+          <span class="sr-only">Time</span>
+          <select id="indexTime">
+            <option value="0">Any time</option>
+            <option value="15">15 minutes or less</option>
+            <option value="30">30 minutes or less</option>
+            <option value="60">1 hour or less</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <p class="index__count" id="indexCount" aria-live="polite">16 recipes</p>
+
+    <div class="grid grid--4" id="indexGrid">
+      <article class="card" data-cat="breakfast" data-time="20">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1602541770236-d2b65f51202c?auto=format&fit=crop&w=800&h=1000&q=75" alt="Cheesy baked ziti in a dish" width="800" height="1000" loading="lazy"><span class="card__time">20 min</span><span class="price-tag"><b>$1.45</b><small>a plate</small></span></a>
+  <p class="card__cat">Pasta Night</p>
+  <h3><a href="recipe.html">Cheesy Baked Ziti</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(128)</span></p>
+</article>
+<article class="card" data-cat="lunch" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bowl of golden lentil soup" width="800" height="1000" loading="lazy"><span class="card__time">15 min</span><span class="price-tag"><b>$0.90</b><small>a plate</small></span></a>
+  <p class="card__cat">Soups</p>
+  <h3><a href="recipe.html">Golden Lentil Soup</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(96)</span></p>
+</article>
+<article class="card" data-cat="mains" data-time="35">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1658308766948-01c85ade2737?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bowl of chili with beans and sour cream" width="800" height="1000" loading="lazy"><span class="card__time">35 min</span><span class="price-tag"><b>$1.60</b><small>a plate</small></span></a>
+  <p class="card__cat">One-Pot</p>
+  <h3><a href="recipe.html">One-Pot Chili with Beans</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(214)</span></p>
+</article>
+<article class="card" data-cat="baking" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1614398751058-eb2e0bf63e53?auto=format&fit=crop&w=800&h=1000&q=75" alt="Sticky chicken thighs on a sheet pan" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="price-tag"><b>$2.25</b><small>a plate</small></span></a>
+  <p class="card__cat">Sheet Pan</p>
+  <h3><a href="recipe.html">Sticky Sheet Pan Chicken Thighs</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 5.0 out of 5">★★★★★</span> 5.0 <span class="muted">(302)</span></p>
+</article>
+<article class="card" data-cat="mains" data-time="30">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&h=1000&q=75" alt="Chicken fried rice in a pan" width="800" height="1000" loading="lazy"><span class="card__time">30 min</span><span class="price-tag"><b>$1.30</b><small>a plate</small></span></a>
+  <p class="card__cat">One-Pot</p>
+  <h3><a href="recipe.html">One-Pan Chicken Fried Rice</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.7 out of 5">★★★★★</span> 4.7 <span class="muted">(74)</span></p>
+</article>
+<article class="card" data-cat="desserts" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1729543502216-292f0bd63186?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bean burrito wrapped in foil" width="800" height="1000" loading="lazy"><span class="card__time">15 min + chill</span><span class="price-tag"><b>$0.95</b><small>a plate</small></span></a>
+  <p class="card__cat">Freezer Meals</p>
+  <h3><a href="recipe.html">Freezer Bean and Cheese Burritos</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(59)</span></p>
+</article>
+<article class="card" data-cat="desserts" data-time="70">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1759409117421-1a64af35f118?auto=format&fit=crop&w=800&h=1000&q=75" alt="A tray of lasagna with basil" width="800" height="1000" loading="lazy"><span class="card__time">1 hr 10 min</span><span class="price-tag"><b>$1.65</b><small>a plate</small></span></a>
+  <p class="card__cat">Freezer Meals</p>
+  <h3><a href="recipe.html">Make-Ahead Sausage Lasagna</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(88)</span></p>
+</article>
+<article class="card" data-cat="drinks" data-time="10">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1777229987546-52ee6be1c4ca?auto=format&fit=crop&w=800&h=1000&q=75" alt="Crispy smashed potatoes" width="800" height="1000" loading="lazy"><span class="card__time">10 min</span><span class="price-tag"><b>$0.60</b><small>a plate</small></span></a>
+  <p class="card__cat">Sides</p>
+  <h3><a href="recipe.html">Crispy Garlic Smashed Potatoes</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(41)</span></p>
+</article>
+<article class="card" data-cat="mains" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1626028937210-754d2118d5f7?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bowl of creamy tomato penne" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="price-tag"><b>$1.20</b><small>a plate</small></span></a>
+  <p class="card__cat">One-Pot</p>
+  <h3><a href="recipe.html">Creamy Tomato Penne</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(167)</span></p>
+</article>
+<article class="card" data-cat="lunch" data-time="20">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1470324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=800&h=1000&q=75" alt="Chicken noodle soup in a ladle" width="800" height="1000" loading="lazy"><span class="card__time">20 min</span><span class="price-tag"><b>$1.10</b><small>a plate</small></span></a>
+  <p class="card__cat">Soups</p>
+  <h3><a href="recipe.html">Easy Chicken Noodle Soup</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.7 out of 5">★★★★★</span> 4.7 <span class="muted">(112)</span></p>
+</article>
+<article class="card" data-cat="breakfast" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1667499989723-c4ab9549d63c?auto=format&fit=crop&w=800&h=1000&q=75" alt="A pot of stovetop mac and cheese" width="800" height="1000" loading="lazy"><span class="card__time">15 min</span><span class="price-tag"><b>$0.85</b><small>a plate</small></span></a>
+  <p class="card__cat">Pasta Night</p>
+  <h3><a href="recipe.html">Stovetop Mac and Cheese</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(83)</span></p>
+</article>
+<article class="card" data-cat="baking" data-time="180">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1700956015209-4735e8bd9163?auto=format&fit=crop&w=800&h=1000&q=75" alt="Roast chicken and peppers on a sheet pan" width="800" height="1000" loading="lazy"><span class="card__time">3 hr</span><span class="price-tag"><b>$2.30</b><small>a plate</small></span></a>
+  <p class="card__cat">Sheet Pan</p>
+  <h3><a href="recipe.html">Sheet Pan Chicken and Peppers</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.6 out of 5">★★★★★</span> 4.6 <span class="muted">(37)</span></p>
+</article>
+<article class="card" data-cat="mains" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1608500218987-0f2b3be34b47?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bowl of beef and potato stew" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="price-tag"><b>$2.40</b><small>a plate</small></span></a>
+  <p class="card__cat">One-Pot</p>
+  <h3><a href="recipe.html">Slow Cooker Beef and Potato Stew</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(190)</span></p>
+</article>
+<article class="card" data-cat="desserts" data-time="90">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1674135529596-cb1f707d231d?auto=format&fit=crop&w=800&h=1000&q=75" alt="Chicken enchiladas in a baking dish" width="800" height="1000" loading="lazy"><span class="card__time">1 hr 30 min</span><span class="price-tag"><b>$1.75</b><small>a plate</small></span></a>
+  <p class="card__cat">Freezer Meals</p>
+  <h3><a href="recipe.html">Freezer-Friendly Chicken Enchiladas</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(65)</span></p>
+</article>
+<article class="card" data-cat="drinks" data-time="5">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1764756994789-ca8a2b4c99a1?auto=format&fit=crop&w=800&h=1000&q=75" alt="Roasted green beans on a tray" width="800" height="1000" loading="lazy"><span class="card__time">5 min</span><span class="price-tag"><b>$0.70</b><small>a plate</small></span></a>
+  <p class="card__cat">Sides</p>
+  <h3><a href="recipe.html">Honey Garlic Green Beans</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.7 out of 5">★★★★★</span> 4.7 <span class="muted">(29)</span></p>
+</article>
+<article class="card" data-cat="breakfast" data-time="20">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1632808664408-f8ab196b0523?auto=format&fit=crop&w=800&h=1000&q=75" alt="Spaghetti and meatballs" width="800" height="1000" loading="lazy"><span class="card__time">20 min</span><span class="price-tag"><b>$2.10</b><small>a plate</small></span></a>
+  <p class="card__cat">Pasta Night</p>
+  <h3><a href="recipe.html">Spaghetti and Turkey Meatballs</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(141)</span></p>
+</article>
+    </div>
+
+    <div class="index__empty" id="indexEmpty" hidden>
+      <p class="kicker">Nothing here yet</p>
+      <p>No recipe matches that. Try fewer filters or a different word.</p>
+      <button class="btn btn--ghost" type="button" id="indexReset">Clear filters</button>
+    </div>
+
+    <nav class="pager" aria-label="Pages">
+      <span class="is-current" aria-current="page">1</span>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <span class="pager__gap" aria-hidden="true">…</span>
+      <a href="#">8</a>
+      <a class="pager__next" href="#">Next <span aria-hidden="true">→</span></a>
+    </nav>
+  </section>
+
+    <!-- Newsletter -->
+  <section class="news news--ink" id="newsletter" aria-labelledby="newsTitle">
+    <div class="container news__inner">
+      <p class="kicker">Your Sunday dinner plan</p>
+      <h2 class="title" id="newsTitle">Five dinners a week. <em>One shopping list.</em></h2>
+      <p>Join 12,000 busy families. Every Sunday you get five dinners for the week, the shopping list and what it all costs.</p>
+      <form class="news__form" action="#" data-thanks="You're in. Your first plan comes on Sunday.">
+        <label class="sr-only" for="email">Your email</label>
+        <input id="email" type="email" placeholder="your email" required>
+        <button class="btn" type="submit">Send me the plan</button>
+      </form>
+      <small>No spam. Unsubscribe any time.</small>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <div class="foot__brand">
+      <a class="foot__logo" href="/">Paprika</a>
+      <p>Good dinners, small grocery bills. Every recipe is priced out at a normal supermarket and tested on a hungry family.</p>
+    </div>
+    <nav aria-label="Recipes">
+      <h2 class="eyebrow">Recipes</h2>
+      <ul><li><a href="recipes.html?cat=mains">One-Pot</a></li><li><a href="recipes.html?cat=lunch">Soups</a></li><li><a href="recipes.html?cat=desserts">Freezer Meals</a></li><li><a href="recipes.html?cat=drinks">Sides</a></li></ul>
+    </nav>
+    <nav aria-label="About">
+      <h2 class="eyebrow">About</h2>
+      <ul><li><a href="about.html">My story</a></li><li><a href="contact.html">Work with me</a></li><li><a href="contact.html">Contact</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="eyebrow">Follow</h2>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li><li><a href="#">YouTube</a></li><li><a href="#newsletter">Newsletter</a></li></ul>
+    </nav>
+  </div>
+  <div class="container foot__base">
+    <p>© 2026 Paprika. All rights reserved.</p>
+    <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
